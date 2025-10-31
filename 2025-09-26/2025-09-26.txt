@@ -1,0 +1,15 @@
+Extension VS code:
+1. Prettier -> for organize code.
+2. Codesnap
+
+
+Chorme Extension
+gofullpage
+
+Website:
+w3school.com
+
+Topic:
+Nested Lsit
+
+

@@ -1,0 +1,272 @@
+
+##  HTML Basic Topics — 5 Tasks Each
+
+### 1️ Headings (`<h1>`–`<h6>`)
+
+1. Create a page with your name in `<h1>` and your school in `<h2>`.
+2. Make a “Today’s Date” heading using `<h3>`.
+3. Write three section headings using `<h2>`, `<h3>`, `<h4>` to show hierarchy.
+4. Create a “Top 3 Goals” title using `<h1>` and three subheadings `<h2>` below it.
+5. Mix all heading levels `<h1>` to `<h6>` in one file to see their sizes.
+
+Solution:
+
+
+  <h1>My Name: John Doe</h1>
+  <h2>My School: SZABIST Hyderabad</h2>
+  <h3>Today’s Date: October 1, 2025</h3>
+
+  <h2>Section One</h2>
+  <h3>Subsection</h3>
+  <h4>Details</h4>
+
+  <h1>Top 3 Goals</h1>
+  <h2>1. Learn Web Development</h2>
+  <h2>2. Build Projects</h2>
+  <h2>3. Get Internship</h2>
+
+  <h1>Heading 1</h1>
+  <h2>Heading 2</h2>
+  <h3>Heading 3</h3>
+  <h4>Heading 4</h4>
+  <h5>Heading 5</h5>
+  <h6>Heading 6</h6>
+  <hr>
+
+---
+
+### 2️ Paragraph (`<p>`)
+
+1. Write a paragraph about your hobby.
+2. Make two paragraphs: one about your favorite subject, one about your favorite food.
+3. Insert a heading `<h2>` above a paragraph describing your best friend.
+4. Write a paragraph with at least 5 sentences and open it in a browser.
+5. Combine heading and paragraph: “My Future Plans” heading with a paragraph under it.
+
+
+Solution:
+
+
+  <p>My hobby is playing football because it keeps me active and healthy.</p>
+  <p>My favorite subject is Computer Science.</p>
+  <p>My favorite food is Biryani.</p>
+
+  <h2>My Best Friend</h2>
+  <p>My best friend is Ali. He is very supportive and kind.</p>
+
+  <p>I love traveling. I have visited many places. I also enjoy coding. It helps me improve my problem-solving skills. In future, I want to be a software engineer.</p>
+
+  <h2>My Future Plans</h2>
+  <p>I want to complete my degree, learn advanced web development, and start my own software company.</p>
+  <hr>
+
+
+---
+
+### 3️ `<strong>` Tag
+
+1. In a paragraph, make your name bold using `<strong>`.
+2. Highlight an important date (like your birthday) using `<strong>`.
+3. Write a safety note paragraph and mark the “Important!” word with `<strong>`.
+4. Make a heading `<h2>` and emphasize one word in it using `<strong>`.
+5. Combine `<strong>` with `<i>` inside a paragraph (nested tags).
+
+Solution:
+
+  <p>My name is <strong>John Doe</strong>.</p>
+  <p>My birthday is on <strong>5th October</strong>.</p>
+  <p><strong>Important!</strong> Always wear a helmet while riding a bike.</p>
+  <h2>My <strong>Journey</strong></h2>
+  <p>This is <strong><i>very important</i></strong> for my career.</p>
+  <hr>
+
+
+---
+
+### 4️ `<b>` Tag
+
+1. Write a paragraph about your favorite movie and bold its title with `<b>`.
+2. Create a list of three favorite colors and bold each with `<b>`.
+3. Make a sentence: “HTML is easy to learn” — bold the word HTML.
+4. In a paragraph, bold the last word.
+5. Create a heading `<h2>` with some words bolded using `<b>`.
+
+Solution
+
+<p>My favorite movie is <b>Inception</b>.</p>
+  <ul>
+    <li><b>Red</b></li>
+    <li><b>Blue</b></li>
+    <li><b>Green</b></li>
+  </ul>
+  <p><b>HTML</b> is easy to learn.</p>
+  <p>Learning HTML is fun and powerful <b>skill</b>.</p>
+  <h2>I love <b>Web Development</b> Projects</h2>
+  <hr>
+
+
+---
+
+### 5️ `<i>` Tag
+
+1. Write a sentence: “My favorite book is [title]” — italicize the title with `<i>`.
+2. Make a paragraph describing your feelings and italicize one emotional word.
+3. In a list of 5 foods, italicize 2 food names.
+4. Combine `<i>` and `<b>` to show an important quote.
+5. Add a foreign word (like “Bonjour”) in a sentence and italicize it.
+
+---
+
+### 6️ `<hr>` Tag
+
+1. Create two paragraphs and separate them with `<hr>`.
+2. Add three sections with headings and divide each section with `<hr>`.
+3. Make a page about your hobbies — use `<hr>` between each hobby.
+4. Insert `<hr>` below the main heading.
+5. Combine `<hr>` with `<br>` to create spacing between topics.
+
+---
+
+### 7️ `<br>` Tag
+
+1. Write your name and address with each line separated by `<br>`.
+2. Create a poem with each line broken using `<br>`.
+3. Make a shopping list but use `<br>` instead of `<ul>`.
+4. Insert `<br>` between two images.
+5. Write a paragraph and force a line break in the middle with `<br>`.
+
+---
+
+### 8️ Ordered List (`<ol>`)
+
+1. List your 5 favorite fruits in an ordered list.
+2. Make an ordered list of your top 3 goals for this year.
+3. Number the steps for making tea using `<ol>`.
+4. Add a heading “My Daily Routine” and then an ordered list.
+5. Make an ordered list with type attribute (type="A" or type="i").
+
+---
+
+### 9️ Unordered List (`<ul>`)
+
+1. List your favorite subjects in an unordered list.
+2. Create a grocery list of at least 6 items.
+3. Make a `<ul>` for “Places to Visit” with 5 places.
+4. Add a heading “Hobbies” then `<ul>` with your hobbies.
+5. Create a `<ul>` with custom bullet style using CSS `list-style-type`.
+
+---
+
+### 10 Nested List (List inside a List)
+
+1. Create a list of continents; under Asia add 3 countries.
+2. Make a recipe list: “Pizza” → under it list ingredients.
+3. In a “Sports” list, nest indoor games under one item.
+4. Make a `<ul>` for your school subjects → under “Science” add Physics, Chemistry, Biology as a nested list.
+5. Combine `<ol>` and `<ul>`: steps in an ordered list, but under one step add unordered ingredients.
+
+---
+
+
+##  HTML Basic Topics — 5 Tasks Each
+
+### 1️ Headings (`<h1>`–`<h6>`)
+
+1. Create a page with your name in `<h1>` and your school in `<h2>`.
+2. Make a “Today’s Date” heading using `<h3>`.
+3. Write three section headings using `<h2>`, `<h3>`, `<h4>` to show hierarchy.
+4. Create a “Top 3 Goals” title using `<h1>` and three subheadings `<h2>` below it.
+5. Mix all heading levels `<h1>` to `<h6>` in one file to see their sizes.
+
+---
+
+### 2️ Paragraph (`<p>`)
+
+1. Write a paragraph about your hobby.
+2. Make two paragraphs: one about your favorite subject, one about your favorite food.
+3. Insert a heading `<h2>` above a paragraph describing your best friend.
+4. Write a paragraph with at least 5 sentences and open it in a browser.
+5. Combine heading and paragraph: “My Future Plans” heading with a paragraph under it.
+
+---
+
+### 3️ `<strong>` Tag
+
+1. In a paragraph, make your name bold using `<strong>`.
+2. Highlight an important date (like your birthday) using `<strong>`.
+3. Write a safety note paragraph and mark the “Important!” word with `<strong>`.
+4. Make a heading `<h2>` and emphasize one word in it using `<strong>`.
+5. Combine `<strong>` with `<i>` inside a paragraph (nested tags).
+
+---
+
+### 4️ `<b>` Tag
+
+1. Write a paragraph about your favorite movie and bold its title with `<b>`.
+2. Create a list of three favorite colors and bold each with `<b>`.
+3. Make a sentence: “HTML is easy to learn” — bold the word HTML.
+4. In a paragraph, bold the last word.
+5. Create a heading `<h2>` with some words bolded using `<b>`.
+
+---
+
+### 5️ `<i>` Tag
+
+1. Write a sentence: “My favorite book is [title]” — italicize the title with `<i>`.
+2. Make a paragraph describing your feelings and italicize one emotional word.
+3. In a list of 5 foods, italicize 2 food names.
+4. Combine `<i>` and `<b>` to show an important quote.
+5. Add a foreign word (like “Bonjour”) in a sentence and italicize it.
+
+---
+
+### 6️ `<hr>` Tag
+
+1. Create two paragraphs and separate them with `<hr>`.
+2. Add three sections with headings and divide each section with `<hr>`.
+3. Make a page about your hobbies — use `<hr>` between each hobby.
+4. Insert `<hr>` below the main heading.
+5. Combine `<hr>` with `<br>` to create spacing between topics.
+
+---
+
+### 7️ `<br>` Tag
+
+1. Write your name and address with each line separated by `<br>`.
+2. Create a poem with each line broken using `<br>`.
+3. Make a shopping list but use `<br>` instead of `<ul>`.
+4. Insert `<br>` between two images.
+5. Write a paragraph and force a line break in the middle with `<br>`.
+
+---
+
+### 8️ Ordered List (`<ol>`)
+
+1. List your 5 favorite fruits in an ordered list.
+2. Make an ordered list of your top 3 goals for this year.
+3. Number the steps for making tea using `<ol>`.
+4. Add a heading “My Daily Routine” and then an ordered list.
+5. Make an ordered list with type attribute (type="A" or type="i").
+
+---
+
+### 9️ Unordered List (`<ul>`)
+
+1. List your favorite subjects in an unordered list.
+2. Create a grocery list of at least 6 items.
+3. Make a `<ul>` for “Places to Visit” with 5 places.
+4. Add a heading “Hobbies” then `<ul>` with your hobbies.
+5. Create a `<ul>` with custom bullet style using CSS `list-style-type`.
+
+---
+
+### 10 Nested List (List inside a List)
+
+1. Create a list of continents; under Asia add 3 countries.
+2. Make a recipe list: “Pizza” → under it list ingredients.
+3. In a “Sports” list, nest indoor games under one item.
+4. Make a `<ul>` for your school subjects → under “Science” add Physics, Chemistry, Biology as a nested list.
+5. Combine `<ol>` and `<ul>`: steps in an ordered list, but under one step add unordered ingredients.
+
+---
+

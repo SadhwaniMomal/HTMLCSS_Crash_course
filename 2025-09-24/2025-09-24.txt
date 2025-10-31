@@ -1,0 +1,5 @@
+Comment key : crtl + /
+cut key : crtl + x
+copy : crtl + c
+save : crtl + s
+select : crtl + a
